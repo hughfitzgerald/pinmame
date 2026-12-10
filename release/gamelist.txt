@@ -929,7 +929,6 @@ Internal Name
 | Future Spa (7-digit conversion)  |  Yes  |  Yes  |  Yes  |  Yes  | futurspb |
 | Future World                     |  Yes  |  Yes  |  Yes  |  Yes  | futurwld |
 | Future World (Free Play)         |  Yes  |  Yes  |  Yes  |  Yes  | futurwldf |
-| GNARLYBOT (Radical! unofficial MO|  Yes  |  Yes  | Yes(2)|  Yes  | gnarlybot |
 | Galaxy                           |  Yes  |  Yes  | Yes(2)|  Yes  | galaxy   |
 | Galaxy (7-Digit conversion, Fixes|  Yes  |  Yes  | Yes(2)|  Yes  | galaxyc  |
 | Galaxy (7-digit conversion)      |  Yes  |  Yes  | Yes(2)|  Yes  | galaxyb  |
