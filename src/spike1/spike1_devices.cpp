@@ -1911,7 +1911,8 @@ void spike1_devices::run_reflexes(uint8_t node, uint64_t now_ns)
 	for (coil &c : m_coil[node]) {
 		if (!c.reflex) continue;
 		const bool active = reflex_triggered(node, c);
-		if (active && !c.trigger_was_active && now_ns >= c.holdoff_end_ns) {
+		// a coil that holds (a flipper) follows its button: the hold-off is for pops and slings
+		if (active && !c.trigger_was_active && (now_ns >= c.holdoff_end_ns || c.reflex_power2 != 0)) {
 			c.power1 = c.reflex_power1;
 			c.power2 = c.reflex_power2;
 			c.phase1_end_ns = now_ns + uint64_t(c.reflex_pulse_ms) * 1000000;

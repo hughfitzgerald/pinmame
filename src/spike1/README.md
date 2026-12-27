@@ -264,7 +264,8 @@ code (its symbols are in the program) rather than from any other emulator:
   first power and time, then a second; a reflex configuration makes the board fire the coil on its
   own when a switch it watches closes - flippers pulse at full power, then hold at the second power
   while the button stays closed (the end-of-stroke switch ends the pulse early); pops and slings
-  pulse once per closure and wait out a hold-off time. Where the reflex frame keeps its switches
+  pulse once per closure and wait out a hold-off time. A flipper does not: it fires again each time
+  its button closes. Where the reflex frame keeps its switches
   depends on the SDK, which its length tells (see `coil_reflex()`: 23 bytes in WWE, 28 in Supreme,
   34 from node firmware 0.28 to 0.52, 43 in Heavy Metal); up to three switches can trigger one
   coil (Heavy Metal's slings have two). `coil_level()` gives a driver's PWM duty (0-255) at a
